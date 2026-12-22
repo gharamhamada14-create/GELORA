@@ -1,0 +1,15 @@
+{
+  "name": "Gelora",
+  "short_name": "Gelora",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#FBF8F3",
+  "theme_color": "#6A1B2E",
+  "icons": [
+    {
+      "src": "Screenshot_2026223_00539_Gallery.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
