@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gelora</title>
+  <meta name="application-name" content="Gelora">
+  <meta name="apple-mobile-web-app-title" content="Gelora">
+  <meta name="theme-color" content="#6A1B2E">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/jpeg" href="Screenshot_2026223_00539_Gallery.jpg">
+  <link rel="apple-touch-icon" href="Screenshot_2026223_00539_Gallery.jpg">
+</head>
+<body style="background:#FBF8F3; color:#6A1B2E; display:flex; align-items:center; justify-content:center; height:100vh; font-family:serif; margin:0;">
+  <h1>Gelora</h1>
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('sw.js');
+    }
+  </script>
+</body>
+</html>
